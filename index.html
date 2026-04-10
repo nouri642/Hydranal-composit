@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safety Card - Novapharm</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header class="header">
+        <p>NOVAPHARM PRODUCTION</p>
+        <h1>بطاقة الطوارئ الرقمية | Carte d'urgence</h1>
+        <div class="product-name">HYDRANAL™ Composite 5</div>
+    </header>
+
+    <main class="main-grid">
+        <section class="section-card">
+            <div class="section-title"><span>🚨</span> بروتوكول الإنقاذ | Secours</div>
+            <div class="rescue-grid">
+                <div class="rescue-item">
+                    <strong>💨 استنشاق</strong>
+                    <p>هواء طلق فوراً واستدعاء الطبيب.</p>
+                </div>
+                <div class="rescue-item">
+                    <strong>👁️ العين</strong>
+                    <p>غسل مستمر بالماء لمدة 15 دقيقة.</p>
+                </div>
+                <div class="rescue-item critical">
+                    <strong>⚠️ ابتلاع</strong>
+                    <p>ممنوع تحفيز القيء. اطلب الإسعاف.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-card emergency">
+            <div class="section-title"><span>📞</span> اتصال سريع</div>
+            <button class="btn btn-red" onclick="openModal('14', 'الحماية المدنية')">🚑 الحماية المدنية</button>
+            <button class="btn btn-blue" onclick="openModal('0560810682', 'مسؤول HSE')">📞 مسؤول HSE</button>
+        </section>
+    </main>
+
+    <footer>
+        NOVAPHARM PRODUCTION &copy; 2026
+    </footer>
+</div>
+
+<div id="modal" class="modal-overlay">
+    <div class="modal-content">
+        <h3 id="modal-title">اتصال</h3>
+        <p class="modal-num" id="modal-num"></p>
+        <div class="modal-btns">
+            <button class="confirm-btn" id="confirm-call">اتصال</button>
+            <button class="cancel-btn" onclick="closeModal()">إلغاء</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
